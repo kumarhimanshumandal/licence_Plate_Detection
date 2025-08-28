@@ -1,0 +1,6 @@
+path: D:/Projects/Car-Number-Plates-Detection/datasets/plates
+train: images/train
+val: images/val
+names:
+  0: license-plate
+nc: 1
