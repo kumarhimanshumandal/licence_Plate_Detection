@@ -1,97 +1,130 @@
-Car Number Plate Detection 🚗🔍
+ 🚗 Car Number Plate Detection
 
-This project demonstrates automatic car number plate detection using two approaches:
+🌐 *Project Repository*
+🔗 Visit the repo: [Car Number Plate Detection](https://github.com/kumarhimanshumandal/licence_Plate_Detection.git)
+🔗 GitHub SSH: git@github.com:kumarhimanshumandal/licence_Plate_Detection.git
+🔗 GitHub CLI: gh repo clone kumarhimanshumandal/licence_Plate_Detection
+👤 Author: *kumarhimanshumandal*
 
-YOLOv5 (Deep Learning) – trained on custom-labeled images.
+---
 
-Haar Cascade (Classical Computer Vision) – using OpenCV’s built-in cascade classifier.
+## 📖 About
 
-Car-Number-Plates-Detection/
-│
-├── best.pt                # Trained YOLOv5 model weights
-├── classes.txt            # Class list (only: license-plate)
-├── data/plates.yaml       # Dataset config for YOLO
-├── datasets/              # Images + labels (train/val)
-├── yolov5/                # YOLOv5 codebase
-├── model/                 # Haar cascade XML file
-├── number_plate.py        # Haar Cascade script
-├── capture_images.py      # Script to capture training images
-├── requirements.txt       # Dependencies
-├── README.md              # Project description
-└── _backup_.../           # Old runs & helper scripts (not required)
+This project demonstrates *automatic car number plate detection* using two approaches:
+
+* *YOLOv5 (Deep Learning)* – trained on a custom dataset for accurate plate detection.
+* *Haar Cascade (Classical Computer Vision)* – using OpenCV’s built-in cascade classifier for lightweight detection.
+
+It allows detection from both *webcam streams* and *static images*.
+
+---
+
+## 🚀 Features
+
+🔍 Real-Time Detection – Detect number plates live from a webcam.
+🤖 YOLOv5 Model – High-accuracy detection using deep learning.
+⚡ Haar Cascade – Lightweight CPU-based detection.
+📂 Dataset Integration – Custom labeled dataset for YOLO training.
+📊 Training Summary – Includes precision, recall, and mAP scores.
+
+---
+
+## 🛠 Tech Stack
+
+🧠 *YOLOv5* – Deep Learning model.
+📷 *OpenCV* – Computer vision operations.
+🐍 *Python* – Core programming language.
+📊 *NumPy, Pandas, Matplotlib* – Data & visualization libraries.
+🔥 *PyTorch* – YOLOv5 backend framework.
+
+---
+
+## 🔧 Setup Instructions
+
+*Clone the repository*
+
+bash
+# HTTPS
+git clone https://github.com/kumarhimanshumandal/licence_Plate_Detection.git
+
+# SSH
+git clone git@github.com:kumarhimanshumandal/licence_Plate_Detection.git
+
+# GitHub CLI
+gh repo clone kumarhimanshumandal/licence_Plate_Detection
 
 
-🚀 How to Run
-1. YOLOv5 (custom trained model)
+*Navigate to project folder*
 
-Run YOLO detection on webcam: 
-Easiest way (recommended)
-
-Just double-click:
-
-run_yolo.bat
-
-Manual command (if you prefer CMD)
-
-From the project root:
-
-python yolov5\detect.py --weights best.pt --source 0 --conf-thres 0.25
-
-Run YOLO on validation images:
-
-python yolov5\detect.py --weights best.pt --source datasets\plates\images\val --conf-thres 0.25
-
-Results will be saved in yolov5\runs\detect\exp.
+bash
+cd licence_Plate_Detection
 
 
-2. Haar Cascade (OpenCV)
+*Install dependencies*
 
-Run Haar-based plate detection on webcam:
-
-python number_plate.py
-
-
-Press Q to quit.
-
-🛠 Requirements
-
-Install dependencies:
-
+bash
 pip install -r requirements.txt
 
 
-Key packages:
+---
 
-torch
+## 🚀 How to Run
 
-opencv-python
+### *YOLOv5 (Custom Trained Model)*
 
-numpy
+Run YOLO detection on webcam:
 
-matplotlib
+bash
+python yolov5/detect.py --weights best.pt --source 0 --conf-thres 0.25
 
-pandas
 
-📊 Training Summary
+Run YOLO on validation images:
 
-Dataset: 149 manually captured & labeled images
+bash
+python yolov5/detect.py --weights best.pt --source datasets/plates/images/val --conf-thres 0.25
 
-Train/Val Split: 120 / 30
 
-Model: YOLOv5n (nano, lightweight)
+👉 Results saved in: yolov5/runs/detect/exp/
 
-Epochs: 30
+---
 
-Results:
+### *Haar Cascade (OpenCV)*
 
-Precision: 0.989
-Recall: 0.933
-mAP@50: 0.991
+Run Haar-based detection on webcam:
 
-📌 Notes
+bash
+python number_plate.py
 
-Use YOLOv5 for higher accuracy.
 
-Haar Cascade is faster but less accurate (useful for quick CPU demos).
+Press *Q* to quit.
 
-Your trained model is stored in best.pt.
+---
+
+## 📊 Training Summary (YOLOv5)
+
+* *Dataset:* 149 manually captured & labeled images
+* *Train/Val Split:* 120 / 30
+* *Model:* YOLOv5n (lightweight nano version)
+* *Epochs:* 30
+
+*Results:*
+
+* Precision: *0.989*
+* Recall: *0.933*
+* mAP\@50: *0.991*
+
+---
+
+## 📌 Notes
+
+✅ Use *YOLOv5* for higher accuracy.
+⚡ Haar Cascade is faster but less accurate (good for demos).
+📂 Trained weights are saved in **best.pt**.
+
+---
+
+## 📧 Contact
+
+For any inquiries or feedback:
+📩 Email: *[himanshutundi@gmail.com](mailto:himanshutundi@gmail.com)*
+🐙 GitHub: [*kumarhimanshumandal*](https://github.com/kumarhimanshumandal)
